@@ -171,9 +171,9 @@ img {
   text-decoration: none;
 }
 
-.brand-logo-img {
-  width: 54px;
-  height: 54px;
+.brand-emblem-img {
+  width: 52px;
+  height: 52px;
   object-fit: contain;
   border-radius: var(--radius-sm);
   background: #ffffff;
@@ -183,38 +183,77 @@ img {
   transition: transform 0.2s ease;
 }
 
-.brand-logo:hover .brand-logo-img {
-  transform: scale(1.05);
+.brand-logo:hover .brand-emblem-img {
+  transform: scale(1.06);
+}
+
+.brand-logo-img {
+  height: 60px;
+  width: auto;
+  max-width: 240px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.hero-logo-showcase {
+  margin: 0 auto 1.75rem auto;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-official-logo {
+  height: 155px;
+  width: auto;
+  max-width: 95%;
+  object-fit: contain;
+  filter: drop-shadow(0 14px 32px rgba(0, 0, 0, 0.45));
+  background: #ffffff;
+  padding: 12px 24px;
+  border-radius: var(--radius-xl);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-official-logo:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
 }
 
 .footer-logo-img {
-  width: 58px;
-  height: 58px;
+  height: 72px;
+  width: auto;
+  max-width: 260px;
   object-fit: contain;
   border-radius: var(--radius-sm);
   background: #ffffff;
-  padding: 3px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 6px 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   flex-shrink: 0;
+  margin-bottom: 0.75rem;
 }
 
 .p-card-logo-img {
-  width: 44px;
-  height: 44px;
+  height: 48px;
+  width: auto;
+  max-width: 140px;
   object-fit: contain;
   background: #ffffff;
   border-radius: var(--radius-sm);
-  padding: 2px;
+  padding: 4px 8px;
   flex-shrink: 0;
 }
 
 .admin-logo-img {
-  width: 44px;
-  height: 44px;
+  height: 50px;
+  width: auto;
+  max-width: 160px;
   object-fit: contain;
   background: #ffffff;
   border-radius: var(--radius-sm);
-  padding: 2px;
+  padding: 4px 8px;
   flex-shrink: 0;
 }
 

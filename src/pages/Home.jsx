@@ -41,6 +41,15 @@ export default function Home() {
             <span>Gateway to Coastal & Digital Knowledge • Gwadar, Balochistan</span>
           </div>
 
+          {/* Official Emblem & Logo Showcase */}
+          <div className="hero-logo-showcase animate-scale-in">
+            <img
+              src="/logo.png"
+              alt="Syed Zahoor Shah Hashmi Digital Library Gwadar Official Logo"
+              className="hero-official-logo"
+            />
+          </div>
+
           <h1 className="hero-title animate-slide-up">
             Explore Knowledge.
             <br />
