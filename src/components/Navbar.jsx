@@ -48,10 +48,11 @@ export default function Navbar() {
         <div className="container header-container">
           {/* Brand Logo & Title */}
           <Link to="/" className="brand-logo" onClick={() => setMobileMenuOpen(false)}>
-            <div className="logo-emblem">
-              <span className="emblem-symbol">📖</span>
-              <span className="emblem-star">✦</span>
-            </div>
+            <img
+              src="/logo.png"
+              alt="Syed Zahoor Shah Hashmi Digital Library Logo"
+              className="brand-logo-img"
+            />
             <div className="brand-text">
               <h1 className="brand-title">
                 Syed Zahoor Shah Hashmi
@@ -168,7 +169,11 @@ export default function Navbar() {
           <div className="mobile-drawer" onClick={(e) => e.stopPropagation()}>
             <div className="mobile-drawer-header">
               <div className="brand-logo">
-                <div className="logo-emblem">📖</div>
+                <img
+                  src="/logo.png"
+                  alt="Syed Zahoor Shah Hashmi Digital Library Logo"
+                  className="brand-logo-img"
+                />
                 <div>
                   <h3 className="brand-title">Syed Zahoor Shah Hashmi</h3>
                   <span className="urdu-title">ڈیجیٹل لائبریری – گوادر</span>

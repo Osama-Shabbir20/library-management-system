@@ -197,7 +197,7 @@ export default function UserAccount() {
           <div className="patron-card-front">
             <div className="p-card-top">
               <div className="p-card-library-brand">
-                <span className="p-logo">📖</span>
+                <img src="/logo.png" alt="Syed Zahoor Shah Hashmi Digital Library Logo" className="p-card-logo-img" />
                 <div>
                   <h3>Syed Zahoor Shah Hashmi Digital Library</h3>
                   <span>Gwadar, Balochistan • Public Digital Pass</span>

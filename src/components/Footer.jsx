@@ -16,7 +16,11 @@ export default function Footer() {
         {/* Column 1: Identity & Legacy */}
         <div className="footer-col col-brand">
           <div className="footer-logo">
-            <span className="logo-symbol">📖</span>
+            <img
+              src="/logo.png"
+              alt="Syed Zahoor Shah Hashmi Digital Library Logo"
+              className="footer-logo-img"
+            />
             <div>
               <h2 className="footer-brand-title">Syed Zahoor Shah Hashmi</h2>
               <span className="footer-brand-subtitle">Digital Library – Gwadar</span>

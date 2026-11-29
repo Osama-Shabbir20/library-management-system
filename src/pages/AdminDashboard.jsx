@@ -97,7 +97,7 @@ export default function AdminDashboard() {
       <header className="admin-header-bar">
         <div className="container admin-header-content">
           <div className="admin-brand">
-            <span className="admin-badge-icon">🏛️</span>
+            <img src="/logo.png" alt="Syed Zahoor Shah Hashmi Digital Library Logo" className="admin-logo-img" />
             <div>
               <h1 className="admin-title">Syed Zahoor Shah Hashmi Digital Library</h1>
               <span className="admin-subtitle">Librarian Management & Cataloging System • Gwadar Desk</span>
